@@ -1,6 +1,6 @@
-import { UserRole } from '@libs/contracts/auth/types/user-role.type';
+import { EUserRole } from '@libs/contracts/auth/enums';
 
 export type RegisterAuthResponse = {
   userId: string;
-  role: UserRole;
+  role: EUserRole;
 };
